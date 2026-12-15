@@ -1,20 +1,45 @@
 function getComputerChoice(){
 const randomNumber=Math.floor(Math.random()*3);
 if(randomNumber===0){
-console.log ("Rock")
+return "Rock"
 }else if(randomNumber===1){
-    console.log ("Paper")
+    return "Paper"
 }else {
     
     return "Scissors"
 }
 }
-console.log(getComputerChoice());
+
+
 
 function getHumanChoice(){
-    const humanChoice=promt(`Επελεξε`)
-    console.log(humanChoice);
+    const humanChoice=prompt(`Chose Rock Paper or Scissors`);
+    let humanChoice1 =humanChoice.slice(0,1).toUpperCase();
+    let humanChoice2 =humanChoice.slice(1).toLowerCase();
+    let humanChoice3 =humanChoice1+humanChoice2
+    return  humanChoice3
 }
+const computerSelection= getComputerChoice();
+const humanSelection=getHumanChoice();
+let computerCount=0;
+let humanCount=0;
+if(computerSelection==="Rock" && humanSelection==="Scissors" || computerSelection==="Scissors" && humanSelection==="Paper" || computerSelection==="Paper" && humanSelection==="Rock"){
+    computerCount+=1;
+}else if(humanSelection==="Rock" && computerSelection==="Scissors" || humanSelection==="Scissors" && computerSelection==="Paper" || humanSelection==="Paper" && computerSelection==="Rock"){
+    humanCount+=1;
+}else {console.log(`Its a tie`);
+}
+
+console.log(`Human:${humanSelection}`);
+console.log(`Computer: ${computerSelection}`);
+console.log(`The score is: Computer:${computerCount} vs Human:${humanCount}`)
+
+
+
+
+    
+
+
 
         
     
