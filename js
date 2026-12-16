@@ -33,14 +33,9 @@ if(computerSelection==="Rock" && humanSelection==="Scissors" || computerSelectio
 console.log(`Human:${humanSelection}`);
 console.log(`Computer: ${computerSelection}`);
 console.log(`The score is: Computer:${computerCount} vs Human:${humanCount}`)
-let gameScore=(computerCount+humanCount)
 
-if(computerSelection===humanSelection || computerSelection!==humanSelection){
-    if(computerSelection===0 && humanSelection===0){
-        roundCount=gameScore+1
-    }
-    roundCount++
-}
+ roundCount++
+
 console.log(`Round: ${roundCount}`);
 if(computerCount<=2 && humanCount<=2){
     return playRound() 
@@ -52,7 +47,7 @@ if(computerCount<=2 && humanCount<=2){
 let computerCount=0;
 let humanCount=0;
 let roundCount=0;
-/* return playRound(); */
+
 playRound()
 }
 
