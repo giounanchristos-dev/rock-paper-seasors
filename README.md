@@ -1,2 +1,2 @@
-# rock-paper-seasors
+# rock-paper-scissors
 game of rock paper seasors
